@@ -252,6 +252,9 @@ LED8 ← LED7 ← LED6 ← LED5
 
 The sequence repeats continuously.
 
+<img width="1600" height="768" alt="image" src="https://github.com/user-attachments/assets/793312ee-bb2a-4268-82d3-658774ed285d" />
+
+
 ---
 
 
